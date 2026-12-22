@@ -22,6 +22,7 @@ Paths are repo-relative. **(planned)** marks paths that don't exist yet. Remove 
 | — | `docs/feature-map.md` | This file |
 | — | `docs/_template.md` | Template for a feature doc |
 | — | `docs/TODO.md`, `docs/todo/README.md`, `docs/todo/_template.md` | Todo index, workflow and template |
+| — | `docs/todo/<feature-name>-<slug>.md` | One file per open todo, listed in `docs/TODO.md`; the milestones are `docs/todo/general-m0-skeleton.md` to `docs/todo/general-m7-challenges.md` |
 | — | `docs/spec/README.md`, `docs/spec/_template.md` | Systems spec index and template (no spec files yet) |
 | notes | `docs/notes/concept.md`, `docs/notes/visual-identity.md`, `docs/notes/profile-and-region.md`, `docs/notes/fog-map.md`, `docs/notes/drifts.md`, `docs/notes/transit-marking.md`, `docs/notes/memos.md`, `docs/notes/find-interests.md`, `docs/notes/challenges.md`, `docs/notes/past-drifts.md`, `docs/notes/privacy-and-safety.md`, `docs/notes/platform.md` | Design notes from the essay draft and the language choice: reasoning, proposed figures, provenance |
 
