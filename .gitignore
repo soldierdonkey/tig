@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved.orig
+
+# Local secrets (API keys for map tiles or place data)
+*.xcconfig.local
+Secrets.xcconfig
