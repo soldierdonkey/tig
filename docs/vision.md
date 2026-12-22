@@ -18,4 +18,4 @@ A phone app for getting lost on purpose: for transit riders, walkers, and anyone
 
 - **Trust.** Location only during a drift, the microphone only while recording, private by default ([privacy-and-safety](notes/privacy-and-safety.md)).
 - **Battery.** Drifts last hours with tracking and recording; the dark screen and lean tracking matter.
-- **Native.** Swift and Apple's frameworks, iPhone first ([platform](notes/platform.md)).
+- **Native.** Swift and Apple's frameworks, iPhone only for now ([platform](notes/platform.md)).

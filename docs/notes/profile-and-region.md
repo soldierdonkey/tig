@@ -4,7 +4,7 @@
 
 From the essay draft (section "Setting out: interests and boundaries"), reformatted 2026-12-21.
 
-**Provenance.** Interests in the profile and a user-set region are the owner's. The figures are the draft's proposed starting values (Q12).
+**Provenance.** Interests in the profile and a user-set region are the owner's. The figures are the draft's proposed starting values (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## Interests
 
@@ -25,7 +25,7 @@ The user picks several and can change them later. Interests are **not a shopping
 
 Setup is deliberately brief. A long questionnaire would suggest the app means to predict every preference and arrange the day around it. Drift only needs to know enough to say that somewhere to the northeast is a cluster of things this person tends to enjoy. What they find there is their own business.
 
-Whether a profile means an account is open (Q6 in [decisions](../decisions.md#open-questions)).
+A profile doesn't mean an account: everything stays on the device (the Account and data row in [decisions](../decisions.md#decisions)).
 
 ## Region
 

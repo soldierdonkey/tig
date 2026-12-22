@@ -4,7 +4,7 @@
 
 From the essay draft (sections "The living map and the fog" and the lifetime main map), reformatted 2026-12-21.
 
-**Provenance.** The live map, a light fog over unvisited areas that hides place descriptions but not transit, and the main map holding every drift's cleared fog and memos are the owner's. Clearing in a circle that stays cleared, only walking clearing fog, tap-to-play on the map, memo clustering, and all figures were added by the draft (Q12).
+**Provenance.** The live map, a light fog over unvisited areas that hides place descriptions but not transit, and the main map holding every drift's cleared fog and memos are the owner's. Clearing in a circle that stays cleared, only walking clearing fog, tap-to-play on the map, memo clustering, and all figures were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The living map
 
@@ -69,8 +69,6 @@ The main map holds the user's whole history, not just the current drift:
 
 Walking past an old memo, a user can stop and hear what they thought the last time they stood there.
 
-## Open questions
+## Settled
 
-- Which map SDK can draw this style and the fog layer (Q2), and where the tiles and transit data come from (Q3, Q5).
-- How cleared fog is stored (Q8).
-- Whether deleting a drift returns its fog (Q13; see [past-drifts](past-drifts.md#editing-and-forgetting)).
+The map SDK, tiles and transit data, how cleared fog is stored, and whether deleting a drift returns its fog are the Map SDK, Map tiles, Transit data, Fog storage and Deleting a drift rows in [decisions](../decisions.md#decisions).

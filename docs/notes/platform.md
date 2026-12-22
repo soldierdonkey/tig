@@ -1,6 +1,6 @@
 # platform
 
-*Rationale only: the language, and the platform questions it opens. The decision is the Language row in [decisions](../decisions.md#decisions); the questions are in [open questions](../decisions.md#open-questions).*
+*Rationale only: the language, and the platform questions it opened. The decisions are the Language, Platform, Map SDK, Map tiles, Code structure and Storage rows in [decisions](../decisions.md#decisions).*
 
 Written 2026-12-21, from the conversation that chose the language.
 
@@ -17,7 +17,7 @@ Most of Drift is platform integration, not custom computation:
 | Vibrations | Core Haptics, `UIFeedbackGenerator` |
 | Idle and speed prompts | CoreLocation plus local notifications |
 | Dark map, fog, trails, memo dots | The map SDK, plus Metal if needed |
-| Saved drifts and memos | SwiftData, or GRDB over SQLite |
+| Saved drifts and memos | GRDB over SQLite (the Storage row) |
 
 Each of these is a Swift-first API. The hardest bugs (background location stopping, audio session interruptions, permission states) come from iOS behaviour that another language can't help with.
 
@@ -34,11 +34,11 @@ Its costs:
 - Location, audio and haptics still native on each platform.
 - Slower iteration while the design is still moving, and the figures in these notes are starting values to test.
 
-Rejected for now: iPhone only, so the costs buy little (Q1).
+Rejected for now: iPhone only (the Platform row), so the costs buy little.
 
 ## Keeping the door open
 
-The recommended code structure (Q9) keeps fog, trail and challenge logic in a **local Swift package with no UI code**: plain functions that take location points and return cleared cells. That is the part that would move to Rust if Android arrives, and a clean boundary makes that a contained job, not a rewrite.
+The chosen code structure (the Code structure row) keeps fog, trail and challenge logic in a **local Swift package with no UI code**: plain functions that take location points and return cleared cells. That is the part that would move to Rust if Android arrives, and a clean boundary makes that a contained job, not a rewrite.
 
 ## The map SDK matters more than the language
 
@@ -49,9 +49,9 @@ The design needs a near-black map, charcoal blocks, grey streets, transit lines 
 | MapKit | Built in and free, but limited styling: the map can't be recoloured this closely |
 | MapLibre Native | Full style control, your own vector tiles (OpenStreetMap-based), custom layers for the fog; works from Swift and also runs on Android |
 
-The recommendation is MapLibre (Q2), which raises where its tiles come from (Q3).
+MapLibre was chosen (the Map SDK row); its tiles are the Map tiles row.
 
 ## Independent of the language
 
-- "Find interests" needs place data: a backend, or OpenStreetMap through Overpass (Q4).
-- Transit stops and lines need GTFS feeds or OpenStreetMap transit data (Q5).
+- "Find interests" needs place data: settled as the POI layer of the vector tiles (the Place data row).
+- Transit stops and lines: settled as OpenStreetMap transit data in the tiles (the Transit data row).

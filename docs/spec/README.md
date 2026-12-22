@@ -2,7 +2,7 @@
 
 One file per system: its model, behaviour and interfaces, with diagrams where they're needed. The roadmap is written from this spec. New spec files start from [_template.md](_template.md).
 
-No spec files yet. A system gets one once the open questions it depends on are settled ([decisions](../decisions.md#open-questions)); until then, its design is in [notes](../notes/).
+No spec files yet. The open questions they waited on are settled ([decisions](../decisions.md#decisions)); until a system's file is written, its design is in [notes](../notes/).
 
 ## Where each fact lives
 

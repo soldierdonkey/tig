@@ -4,7 +4,7 @@
 
 From the essay draft (section "Start drift, stop drift"), reformatted 2026-12-21.
 
-**Provenance.** The start/stop button at the bottom centre is the owner's. The idle prompt, the short-drift prompt, the end summary and titles were added by the draft (Q12).
+**Provenance.** The start/stop button at the bottom centre is the owner's. The idle prompt, the short-drift prompt, the end summary and titles were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## Starting
 

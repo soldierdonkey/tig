@@ -4,7 +4,7 @@
 
 From the essay draft (section "Weekly and monthly challenges"), reformatted 2026-12-21.
 
-**Provenance.** Weekly and monthly challenges behind the bottom-left button are the owner's. Every example challenge, the counts, the station-style stamps and the absence of leaderboards were added by the draft (Q12).
+**Provenance.** Weekly and monthly challenges behind the bottom-left button are the owner's. Every example challenge, the counts, the station-style stamps and the absence of leaderboards were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The button
 
@@ -53,7 +53,6 @@ Sustained attention:
 | Monthly challenges | 2 at a time, refreshed on the 1st |
 | Example monthly fog goal | 0.5 km² of new ground (about 8 km of unfamiliar streets at the 60 m path width in [fog-map](fog-map.md#proposed-values)) |
 
-## Open questions
+## Settled
 
-- Where challenges come from: bundled with the app or fetched (Q15 in [decisions](../decisions.md#open-questions)).
-- Which challenges can be checked automatically. "Find something yellow" can't; it needs a self-report (unspecified).
+Challenges are bundled with the app, and those the app can't check itself ("find something yellow") are completed by the user tapping done: the Challenges row in [decisions](../decisions.md#decisions).

@@ -4,7 +4,7 @@
 
 From the essay draft (section "Trust on the move"), reformatted 2026-12-21.
 
-**Provenance.** Added by the draft; the owner's notes did not cover it (Q12).
+**Provenance.** Added by the draft; the owner's notes did not cover it (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## What's at stake
 
@@ -20,7 +20,7 @@ These shape the design from the beginning, not as a later feature.
 1. **Location only during a drift.** Tracking runs only while a drift is running, and a visible indicator shows that it is.
 2. **Microphone only while recording.** Audio is captured only while the memo button is active ([memos](memos.md#trust)).
 3. **Private by default.** Drifts and recordings are private.
-4. **Sharing is deliberate.** If sharing is ever offered, it is a separate choice for each item, with the option to trim the start and end of a route so a home address isn't exposed (Q14 in [decisions](../decisions.md#open-questions)).
+4. **Sharing is deliberate.** If sharing is ever offered, it is a separate choice for each item, with the option to trim the start and end of a route so a home address isn't exposed. The first version has no sharing (the Sharing row in [decisions](../decisions.md#decisions)).
 5. **Export and delete.** Users can export or delete their data without difficulty.
 6. **Consideration.** Users are reminded to be considerate when recording near other people.
 

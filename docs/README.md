@@ -3,8 +3,8 @@
 Docs for contributors and agents: how Drift works and why. Not a user guide. Rules: [AGENTS.md](../AGENTS.md). New feature docs start from [_template.md](_template.md).
 
 - **[vision.md](vision.md):** what Drift is and what it should feel like. Read this first.
-- **[decisions.md](decisions.md):** settled design decisions, and the open questions with a recommendation for each.
-- **[spec/README.md](spec/README.md):** the systems spec, one file per system with its model, behaviour and interfaces. Empty until the open questions it depends on are settled; until then the design is in the notes.
+- **[decisions.md](decisions.md):** settled design decisions, and any open questions with a recommendation for each.
+- **[spec/README.md](spec/README.md):** the systems spec, one file per system with its model, behaviour and interfaces. No files yet; until a system's file is written, its design is in the notes.
 - **[roadmap.md](roadmap.md):** milestones and ideas for later.
 - **[feature-map.md](feature-map.md):** every file and folder in the repo, grouped by feature. Start here to find where something lives.
 - **`notes/`:** design notes, one per topic, reformatted from the essay draft *Drift: An Essay on Getting Lost on Purpose*. They keep the reasoning, the proposed figures, and which details were the owner's and which the draft added.
@@ -19,7 +19,7 @@ Docs for contributors and agents: how Drift works and why. Not a user guide. Rul
   - [challenges](notes/challenges.md): weekly and monthly challenges, stamps, no rankings
   - [past-drifts](notes/past-drifts.md): the catalogue of drifts, playback, editing and forgetting
   - [privacy-and-safety](notes/privacy-and-safety.md): trust commitments and safety on the street
-  - [platform](notes/platform.md): native Swift over a Rust core, and the map SDK question
+  - [platform](notes/platform.md): native Swift over a Rust core, and the map SDK
 - **`features/<feature-name>.md`:** one in-depth doc per feature, created with its code.
 - **[TODO.md](TODO.md):** open multi-step work, with the date added and progress. Each todo's plan lives in `todo/`; the workflow is in [todo/README.md](todo/README.md).
 

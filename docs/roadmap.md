@@ -4,7 +4,7 @@ Milestones and ideas for later. Milestones are todos ([todo/README.md](todo/READ
 
 ## Milestones
 
-Not set yet. The first milestone waits on the open questions that shape the project: Q2, Q6, Q7 and Q9 in [decisions](decisions.md#open-questions).
+Not set yet. The questions that shape them are settled in [decisions](decisions.md#decisions); the next step is writing the milestones as todos.
 
 A possible order, to be confirmed when the milestones are written as todos:
 
@@ -19,7 +19,8 @@ A possible order, to be confirmed when the milestones are written as todos:
 
 ## Ideas for later
 
-- Android (Q1 in [decisions](decisions.md#open-questions)).
+- Android (the Platform row in [decisions](decisions.md#decisions)).
+- Self-built tiles with niche POI attributes and transit route relations (the Map tiles and Transit data rows).
 - Search and filters in the drift list ([past-drifts](notes/past-drifts.md#growing-the-list)).
-- Sharing with route trimming (Q14).
-- iCloud sync (Q6).
+- Sharing with route trimming (the Sharing row).
+- iCloud sync, which would revisit the Account and data row.

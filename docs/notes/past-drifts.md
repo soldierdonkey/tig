@@ -4,7 +4,7 @@
 
 From the essay draft (section "Previous drifts: the personal catalogue"), reformatted 2026-12-21.
 
-**Provenance.** The bottom-right button opening a list of every completed drift is the owner's. Route thumbnails, sequential memo playback, search and filters, and editing and deletion were added by the draft (Q12).
+**Provenance.** The bottom-right button opening a list of every completed drift is the owner's. Route thumbnails, sequential memo playback, search and filters, and editing and deletion were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The list
 
@@ -46,7 +46,7 @@ The archive belongs to the user, and ownership includes the right to edit and to
 - delete individual recordings;
 - remove a drift altogether.
 
-Deleting a drift removes it from the list. The user might reasonably be offered the choice of whether the fog it cleared returns (Q13 in [decisions](../decisions.md#open-questions)).
+Deleting a drift removes it from the list. The user is asked whether the fog it cleared returns, with keeping it as the default (the Deleting a drift row in [decisions](../decisions.md#decisions)).
 
 ## Example: Mika
 

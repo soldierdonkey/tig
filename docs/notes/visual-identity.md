@@ -4,7 +4,7 @@
 
 From the essay draft, reformatted 2026-12-21.
 
-**Provenance.** The three colours and the six button positions are the owner's. Naming the yellow *yamabuki*, the colour roles, the typography, icon and vibration details, and the dimmed top row were added by the draft (Q12 in [decisions](../decisions.md#open-questions)).
+**Provenance.** The three colours and the six button positions are the owner's. Naming the yellow *yamabuki*, the colour roles, the typography, icon and vibration details, and the dimmed top row were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## Palette: yellow, black, dark grey
 

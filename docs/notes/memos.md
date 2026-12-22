@@ -4,7 +4,7 @@
 
 From the essay draft (section "Memos: a voice pinned to a place"), reformatted 2026-12-21.
 
-**Provenance.** A voice memo tied to its location, recorded from the top-centre button, is the owner's. Press-to-start and press-to-stop, the yellow dots, renaming and deleting, and the limits were added by the draft (Q12).
+**Provenance.** A voice memo tied to its location, recorded from the top-centre button, is the owner's. Press-to-start and press-to-stop, the yellow dots, renaming and deleting, and the limits were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The button
 

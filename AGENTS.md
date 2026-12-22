@@ -28,14 +28,14 @@ Settled design decisions are in [docs/decisions.md](docs/decisions.md). If a cha
    - Docs go in the same commit as the change they describe.
 6. **Update the changelog.** For every change a user of the app would notice, add a line to the topmost (unreleased) section of [CHANGELOG.md](CHANGELOG.md), starting with the feature name.
 7. **Test before committing.**
-   - Run these before every commit that touches code. **There is no Xcode project yet**: fill in the exact scheme, package and simulator names when the first milestone creates them, and until then say that the checks don't exist.
+   - Run these before every commit that touches code. **There is no Xcode project yet**: fill in the exact simulator name when the first milestone creates the project, and until then say that the checks don't exist.
 
      | Check | Command (planned) |
      | --- | --- |
      | Build the app | `xcodebuild -scheme Drift -destination 'platform=iOS Simulator,name=<simulator>' build` |
      | App tests | `xcodebuild -scheme Drift -destination 'platform=iOS Simulator,name=<simulator>' test` |
-     | Core package tests (UI-free logic) | `swift test --package-path <core package>` |
-     | Formatting and lints, no warnings | not chosen yet (see [decisions](docs/decisions.md#open-questions)) |
+     | Core package tests (UI-free logic) | `swift test --package-path DriftCore` |
+     | Formatting and lints, no warnings | `swift format lint --strict --recursive .` (`swift-format`, the Formatting and lints row in [decisions](docs/decisions.md#decisions)) |
 
    - If you made a change a user would see (anything drawn, any control, any prompt or vibration), look at it in the Simulator. To capture the screen for an agent, run `xcrun simctl io booted screenshot <path>` and read the PNG. Look and feel can't be tested automatically, so say what you checked by hand.
    - Location, background tracking, audio recording, haptics and battery use can't be judged in the Simulator. Simulated routes (a GPX file, or `xcrun simctl location`) cover the logic; anything that depends on the real device goes on a checklist for the owner, and the feature doc's Changes entry says what was checked on a phone.
@@ -46,7 +46,7 @@ Settled design decisions are in [docs/decisions.md](docs/decisions.md). If a cha
    - Every behaviour knob (distances, durations, thresholds, counts) is a property of one tunables type, with its default in one place.
    - No magic colours or constants in views or logic.
    - When you add a property, list it in the owning feature doc's **Config / tunables** table.
-   - Where the theme and tunables types live is settled with the first milestone; record it here when it is.
+   - The tunables type is `Tunables` in `DriftCore`; the theme type is `Theme` in `Drift/Theme/` ([Where things go](#where-things-go)).
 
 ## Checklist before committing
 
@@ -61,20 +61,20 @@ Settled design decisions are in [docs/decisions.md](docs/decisions.md). If a cha
 
 - Commit directly to `main` unless asked otherwise. **The only remote is `origin`, the GitHub repo `soldierdonkey/tig`. Push only when the owner asks, and don't add other remotes.**
 - The app is **Drift**; `tig` is the repository's name. Use "Drift" in user-facing text and docs about the app.
-- **Native Swift** (the Language row in [decisions](docs/decisions.md#decisions)): SwiftUI for the interface, Apple frameworks for location, audio and haptics. iPhone first.
+- **Native Swift** (the Language row in [decisions](docs/decisions.md#decisions)): SwiftUI for the interface, Apple frameworks for location, audio and haptics. iPhone only for now (the Platform row).
 - Don't edit generated or user-specific files: `*.xcuserstate`, `xcuserdata/`, `DerivedData/`, build output.
 - Privacy is a design rule, not a feature to add later: location only while a drift runs, the microphone only while the memo button is active, everything private by default ([privacy-and-safety](docs/notes/privacy-and-safety.md)).
 
 ### Where things go
 
-Filled in by the first milestone, once the Code structure question in [decisions](docs/decisions.md#open-questions) is settled.
+From the Code structure and Code layout rows in [decisions](docs/decisions.md#decisions). Remove **(planned)** when the first milestone creates a path.
 
 | What | Where |
 | --- | --- |
-| The iOS app (SwiftUI views, platform services) | (planned) |
-| UI-free logic (fog, trails, challenges), unit tested | (planned) |
-| Theme and tunables (rule 9) | (planned) |
-| Simulated routes for testing (GPX) | (planned) |
+| The iOS app (SwiftUI views, platform services) | `Drift/` (planned) |
+| UI-free logic (fog, trails, challenges), unit tested | `DriftCore/`, the `DriftCore` Swift package (planned) |
+| Theme and tunables (rule 9) | `Theme` in `Drift/Theme/`; `Tunables` in `DriftCore/` (planned) |
+| Simulated routes for testing (GPX) | `SimulatedRoutes/` (planned) |
 | Dev scripts | `scripts/` (planned) |
 
 ## Todos

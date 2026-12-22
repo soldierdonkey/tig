@@ -4,7 +4,7 @@
 
 From the essay draft (section "Knowing when you are riding"), reformatted 2026-12-21.
 
-**Provenance.** The top-right button pressed on boarding and again on leaving is the owner's. Solid and dashed lines, corrections after the fact, the speed prompt, and handling for lost signal underground were added by the draft (Q12).
+**Provenance.** The top-right button pressed on boarding and again on leaving is the owner's. Solid and dashed lines, corrections after the fact, the speed prompt, and handling for lost signal underground were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The button
 

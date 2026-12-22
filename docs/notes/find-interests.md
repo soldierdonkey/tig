@@ -4,7 +4,7 @@
 
 From the essay draft (section "Find interests: a compass, not a route"), reformatted 2026-12-21.
 
-**Provenance.** A search of the region for places matching the profile's interests, answered with a vague area and direction instead of an exact spot, is the owner's. The soft patch with an edge arrow, the rough walking time, the suggested stop, and the figures were added by the draft (Q12).
+**Provenance.** A search of the region for places matching the profile's interests, answered with a vague area and direction instead of an exact spot, is the owner's. The soft patch with an edge arrow, the rough walking time, the suggested stop, and the figures were added by the draft (accepted: the Draft additions row in [decisions](../decisions.md#decisions)).
 
 ## The button
 
@@ -42,6 +42,6 @@ An exact location turns the drift back into an errand: the user follows the shor
 
 Her old map would have listed highly rated rooftop cafés sorted by distance, each with a hundred photographs. Drift tells her only that there may be a good view to the north. She spends twenty minutes finding stairways, passes a tiny shop selling fountain-pen ink, records a memo about it, and emerges on the top level of a public parking structure just as the light turns orange. No list would have sent her there.
 
-## Open questions
+## Settled
 
-- Where the place data comes from, and how interests map to it (Q4 in [decisions](../decisions.md#open-questions)).
+Where the place data comes from, and how interests map to it, is the Place data row in [decisions](../decisions.md#decisions).

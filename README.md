@@ -4,7 +4,7 @@ An iPhone app for getting lost on purpose: for transit riders, walkers, and anyo
 
 `tig` is the repository's name; the app is Drift.
 
-**Status:** design only. The core features are settled in [docs/decisions.md](docs/decisions.md), and the app will be native Swift. Still open there: the map SDK, the sources for tiles, places and transit, storage, accounts, and whether to accept the essay draft's proposed figures. The reasoning is in [docs/notes/](docs/notes/).
+**Status:** design only. The core features are settled in [docs/decisions.md](docs/decisions.md), and the app will be native Swift. So are the technical choices: MapLibre with OpenStreetMap tiles, GRDB storage, no account, and the essay draft's figures as starting values. The reasoning is in [docs/notes/](docs/notes/).
 
 ## Repository layout
 
@@ -21,4 +21,4 @@ For a map of every file and the feature it belongs to, see **[docs/feature-map.m
 
 - Commit directly to `main`. The remote is the GitHub repo `soldierdonkey/tig`, and nothing is pushed unless the owner asks.
 - Contributors, both people and agents: read [AGENTS.md](AGENTS.md) for the documentation, testing and commit rules.
-- To settle the open questions, run `/resolve docs/decisions.md`.
+- To settle new open questions in [docs/decisions.md](docs/decisions.md), run `/resolve docs/decisions.md`.
